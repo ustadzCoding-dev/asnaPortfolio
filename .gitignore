@@ -1,0 +1,19 @@
+# Node.js (tidak dipakai di project ini)
+node_modules/
+package.json
+package-lock.json
+npm-debug.log
+
+# File environment dan konfigurasi lokal
+.env
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+
+# Composer bin (boleh diabaikan)
+vendor/bin/
+
+# Jangan ignore vendor/ dan forms/ karena dibutuhkan untuk PHPMailer dan backend
+# Jangan ignore composer.json dan composer.lock
+# Jangan ignore assets/, index.html, forms/
